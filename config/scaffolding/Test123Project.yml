@@ -8,10 +8,119 @@ packages:
   gitUsername: rupjyotiibm
   gitBranch: main
 - name: DADA_GlobalVariable1
+  version: "1.0"
   gitServerName: SIQAGitHub
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
+- name: WmSalesforceProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
+services:
+- serviceName: project.test123.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:testRuka
+  packages:
+  - name: Test123Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+- serviceName: project.test123.integrations:testGV
+  packages:
+  - name: Test123Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+- serviceName: GB_1:readGlobalvariable
+  packages:
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+- serviceName: pub.globalVariable:getGlobalVariable
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2105
 configurationVariables:
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.refreshToken
+  : "{AES}EQHy/XAuhQ5jza5ZKR2OX2aRG9b0kW9rPMXAkNSljzgsQVHUP6oWl21IzdJmxjTyG5/wpUEaX25O0N2KvUR4xBJAH+kkGCihHXguHLPhOkVRbsXyBebXXytmv/3IY8IJ"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
   jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.authorizationServerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/oauth2/authorize
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.authorizationHeaderInTokenRefresh
+  : "false"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.accessTokenRefreshURLRequest
+  : Body Query String
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.instanceURL
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.authenticationServerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.timeoutType
+  : auto
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.maximumPoolSize
+  : "10"
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth.consumerId
+  : 3MVG97L7PWbPq6Uyep76O9fpPy2_uHcvG1f.M13oVezKgr7BCIES_ekum5zVVOtSUzassuRByKdQPlSLgiA5_
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cx.grant_type
+  : refresh_token
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.scope
+  : offline_access api refresh_token
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth.consumerSecret
+  : "{AES}AicILy8RyQFZ+0UWhsR8Et2hvNk13xGJI6AFcnbCu2j287dmuXi8hSkBMsBkYj3Si2a/NtjE1J31e6P02a6nQWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.poolable
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth.accessToken
+  : "{AES}dHW1JP6pNt3N5J6D4loNv0FAgIbNZikz91Oey6JuQfLg9nNJIUyPx5Jz/s/0X6Jky9eul8R9syVcQjEVEtwi5vdF4/7KOeLwFsLWcSpg9g13V6O1oaPTpoScEnJ8zluAky4zIB89Go9LgUhYbnbch2mK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.connectionEnabled
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.oauth_v20.authorizationHeaderPrefix
+  : Bearer
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..test123..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testRuka.minimumPoolSize
+  : "1"

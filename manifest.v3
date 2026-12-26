@@ -10,17 +10,18 @@
   <null name="replication_services"/>
   <record name="requires" javaclass="com.wm.util.Values">
     <value name="DADA_GlobalVariable1">1.0</value>
+    <value name="WmSalesforceProvider">10.7.0.0.71</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">5</value>
+  <value name="build">6</value>
   <null name="description"/>
   <value name="created_date">26-12-2026 20:46:15 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-26T20:52:54.289425617Z</value>
+  <value name="lastUpdated">2026-12-26T20:53:10.269559997Z</value>
   <value name="wmProjectId">flf549afa01b6ff6c8fe5f01</value>
   <value name="creator">Rupjyoti Kaur</value>
 </Values>
